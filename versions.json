@@ -56,6 +56,43 @@
           "size": 10430971
         }
       }
+    },
+    {
+      "version": "0.1.0.0",
+      "lineage": "remake",
+      "status": "archived",
+      "date": "2026-12-24",
+      "platforms": [
+        "android",
+        "windows",
+        "web",
+        "source"
+      ],
+      "release_url": "https://github.com/henerd/ArmorTurretTD-Archive/releases/tag/0.1.0.0",
+      "source_ref": "henerd/ArmorTurretTD@v0.1.0.0",
+      "notes": "첫 플레이어블 버티컬 슬라이스: 맵1·웨이브5, WASP/RANGER 3레벨, JACKAL/KESTREL, 고정 지지대+회전 헤드, 모바일 배치",
+      "assets": {
+        "source": {
+          "file": "ArmorTurretTD_0.1.0.0_source.zip",
+          "sha256": "BC539CC5EF8F592D0E65C05386EE371EF30FF3AFA12908F7216EB233046DC518",
+          "size": 6257987
+        },
+        "windows": {
+          "file": "ArmorTurretTD_0.1.0.0_Windows.zip",
+          "sha256": "2E372F808692E9AC573DBDFF5A5E0744FCFBCB310567959C1A21C64AB5988673",
+          "size": 44910880
+        },
+        "web": {
+          "file": "ArmorTurretTD_0.1.0.0_Web.zip",
+          "sha256": "58AF2790FD5FF5A1EDE8CE1D1357E3446DE9984510A4A15EAE5AF79114D8D956",
+          "size": 16086351
+        },
+        "android": {
+          "file": "ArmorTurretTD_0.1.0.0_Android.apk",
+          "sha256": "D96A1827E30F5FC1549E8FA3ABB0EEDAEC54EED77EC86AC737AB1B667E461870",
+          "size": 58165225
+        }
+      }
     }
   ]
 }
