@@ -93,6 +93,43 @@
           "size": 58165225
         }
       }
+    },
+    {
+      "version": "0.1.1.0",
+      "lineage": "remake",
+      "status": "archived",
+      "date": "2026-12-24",
+      "platforms": [
+        "android",
+        "windows",
+        "web",
+        "source"
+      ],
+      "release_url": "https://github.com/henerd/ArmorTurretTD-Archive/releases/tag/0.1.1.0",
+      "source_ref": "henerd/ArmorTurretTD@v0.1.1.0",
+      "notes": "C 업데이트: 자체 합성 사운드 20종, SoundBank, 적 엔진 루프, 최대 레벨 지지대 반경 기반 타워 비겹침 판정 강화",
+      "assets": {
+        "source": {
+          "file": "ArmorTurretTD_0.1.1.0_source.zip",
+          "sha256": "72529726D0589DA8C6E8A19306EA934C171E838E9AF68EC2D6C4FF8A77664ABB",
+          "size": 7441373
+        },
+        "windows": {
+          "file": "ArmorTurretTD_0.1.1.0_Windows.zip",
+          "sha256": "8AAD0A953EF12780362137E6DDE3669818548688900CCCC4472B4685CF14CA28",
+          "size": 45138007
+        },
+        "web": {
+          "file": "ArmorTurretTD_0.1.1.0_Web.zip",
+          "sha256": "A0B408475E4A5386F4313ECBA5EA5C7794AA52BAEABA4A123874AA6F9B562650",
+          "size": 16313561
+        },
+        "android": {
+          "file": "ArmorTurretTD_0.1.1.0_Android.apk",
+          "sha256": "83A6F7EA87456CCCC469D30AC12F31BFE4CAC7D7C063E958A15C0CF553005B00",
+          "size": 58411394
+        }
+      }
     }
   ]
 }
