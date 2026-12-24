@@ -25,6 +25,38 @@
       "release_url": "https://github.com/henerd/ArmorTurretTD-Releases/releases/tag/v0.3.0-alpha",
       "source_ref": "henerd/ArmorTurretTD@legacy-v0.3.0-alpha",
       "notes": "레거시 Android 테스트 빌드"
+    },
+    {
+      "version": "0.0.1.0",
+      "lineage": "remake",
+      "status": "archived",
+      "date": "2026-12-24",
+      "platforms": [
+        "web",
+        "windows",
+        "source"
+      ],
+      "release_url": "https://github.com/henerd/ArmorTurretTD-Archive/releases/tag/0.0.1.0",
+      "web_url": "https://henerd.github.io/ArmorTurretTD-Archive/play/0.0.1.0/",
+      "source_ref": "henerd/ArmorTurretTD@v0.0.1.0",
+      "notes": "리메이크 기반 구축: 버전 시스템, UI 토큰 허브, 아카이브 정책",
+      "assets": {
+        "source": {
+          "file": "ArmorTurretTD_0.0.1.0_source.zip",
+          "sha256": "CE4054BA10DA73BC9E632E98AC4DA1B37A1945905DFDF144A658EA51162E1B05",
+          "size": 21494
+        },
+        "windows": {
+          "file": "ArmorTurretTD_0.0.1.0_Windows.zip",
+          "sha256": "F449CBE5FB9AE9F6E0CA8A5070D6DDAE2CD0D189B5A4D339BCA42244BA103F69",
+          "size": 39255389
+        },
+        "web": {
+          "file": "ArmorTurretTD_0.0.1.0_Web.zip",
+          "sha256": "746044191351EE63F1BF14B6A255017D916F12F6FFF8F294D1AA526F28E18AB2",
+          "size": 10430971
+        }
+      }
     }
   ]
 }
