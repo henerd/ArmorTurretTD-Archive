@@ -29,7 +29,7 @@ Armor Turret TD의 모든 버전을 영구 보관하고, 언제든 다시 꺼내
 
 - Windows: ZIP을 완전히 풀고 실행 파일을 바로 실행
 - Android: APK를 설치 (출처 허용 필요)
-- Web: Web ZIP을 풀어 로컬 서버로 실행하거나 아카이브 Pages에 게시된 버전 링크 이용
+- Web: Web ZIP을 풀어 `python -m http.server` 같은 로컬 HTTP 서버로 `index.html` 실행
 
 ## 원칙
 

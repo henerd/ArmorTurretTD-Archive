@@ -37,7 +37,6 @@
         "source"
       ],
       "release_url": "https://github.com/henerd/ArmorTurretTD-Archive/releases/tag/0.0.1.0",
-      "web_url": "https://henerd.github.io/ArmorTurretTD-Archive/play/0.0.1.0/",
       "source_ref": "henerd/ArmorTurretTD@v0.0.1.0",
       "notes": "리메이크 기반 구축: 버전 시스템, UI 토큰 허브, 아카이브 정책",
       "assets": {

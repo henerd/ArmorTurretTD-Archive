@@ -14,7 +14,7 @@
 - 버전 아카이브 저장소(`ArmorTurretTD-Archive`)와 정책 수립
 
 ## 다시 플레이하기
-- **Web**: `ArmorTurretTD_0.0.1.0_Web.zip`을 풀고 로컬 HTTP 서버로 `index.html` 실행. 아카이브 Pages가 활성화되면 `https://henerd.github.io/ArmorTurretTD-Archive/play/0.0.1.0/`에서도 실행.
+- **Web**: `ArmorTurretTD_0.0.1.0_Web.zip`을 풀고 로컬 HTTP 서버(예: `python -m http.server 8080`)로 `index.html`을 연다.
 - **Windows**: `ArmorTurretTD_0.0.1.0_Windows.zip`을 완전히 풀고 `ArmorTurretTD.exe` 실행.
 - **소스**: `ArmorTurretTD_0.0.1.0_source.zip`은 `v0.0.1.0` 태그 스냅샷. Godot 4.7.1로 열어 실행한다.
 
