@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "updated": "2026-12-24",
+  "versions": [
+    {
+      "version": "legacy-v0.2.0-alpha",
+      "lineage": "legacy",
+      "status": "frozen",
+      "date": "2026-09-09",
+      "platforms": [
+        "windows"
+      ],
+      "release_url": "https://github.com/henerd/ArmorTurretTD-Releases/releases/tag/v0.2.0-alpha",
+      "source_ref": "henerd/ArmorTurretTD@legacy-v0.3.0-alpha (legacy lineage)",
+      "notes": "레거시 Windows 알파 빌드"
+    },
+    {
+      "version": "legacy-v0.3.0-alpha",
+      "lineage": "legacy",
+      "status": "frozen",
+      "date": "2026-12-24",
+      "platforms": [
+        "android"
+      ],
+      "release_url": "https://github.com/henerd/ArmorTurretTD-Releases/releases/tag/v0.3.0-alpha",
+      "source_ref": "henerd/ArmorTurretTD@legacy-v0.3.0-alpha",
+      "notes": "레거시 Android 테스트 빌드"
+    }
+  ]
+}

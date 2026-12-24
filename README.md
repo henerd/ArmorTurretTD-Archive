@@ -1,0 +1,36 @@
+# Armor Turret TD Archive
+
+Armor Turret TD의 모든 버전을 영구 보관하고, 언제든 다시 꺼내 플레이할 수 있게 하는 버전 아카이브입니다.
+
+- 본편 개발 저장소: https://github.com/henerd/ArmorTurretTD
+- 기존 공개 배포 저장소(레거시): https://github.com/henerd/ArmorTurretTD-Releases
+- 게임 버전 규칙: `A.B.C.D` (A 대격변, B 신규 콘텐츠, C 기능·수정, D 마이크로패치)
+
+## 버전 목록
+
+| 버전 | 계보 | 날짜 | 플랫폼 | 상태 | 아카이브 |
+|---|---|---|---|---|---|
+| legacy-v0.2.0-alpha | 레거시 | 2026-09-09 | Windows | 동결 | [Releases](https://github.com/henerd/ArmorTurretTD-Releases/releases/tag/v0.2.0-alpha) |
+| legacy-v0.3.0-alpha | 레거시 | 2026-12-24 | Android | 동결 | [Releases](https://github.com/henerd/ArmorTurretTD-Releases/releases/tag/v0.3.0-alpha) |
+
+새 계보(`0.0.1.0`~)의 버전은 이 저장소의 Releases와 `versions/` 폴더에 버전별로 추가됩니다.
+
+## 보관 항목
+
+각 버전은 다음을 한 세트로 보관합니다.
+
+- `ArmorTurretTD_<버전>_source.zip`: 해당 태그의 전체 소스 스냅샷
+- 실행 빌드: Windows ZIP, Android APK, Web ZIP 중 생성 가능한 것
+- `versions/<버전>/README.md`: 버전 요약, 변경 내용, 실행 방법, SHA-256
+- 스크린샷: `versions/<버전>/screenshot.png`
+
+## 실행
+
+- Windows: ZIP을 완전히 풀고 실행 파일을 바로 실행
+- Android: APK를 설치 (출처 허용 필요)
+- Web: Web ZIP을 풀어 로컬 서버로 실행하거나 아카이브 Pages에 게시된 버전 링크 이용
+
+## 원칙
+
+- 한 번 보관한 버전의 파일은 수정하지 않습니다. 수정은 새 버전으로만 발행합니다.
+- 레거시와 리메이크는 계보가 다르므로 버전 문자열로 구분합니다. (`legacy-v*` / `A.B.C.D`)
