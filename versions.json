@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-24",
+  "updated": "2026-12-28",
   "versions": [
     {
       "version": "legacy-v0.2.0-alpha",
@@ -128,6 +128,58 @@
           "file": "ArmorTurretTD_0.1.1.0_Android.apk",
           "sha256": "83A6F7EA87456CCCC469D30AC12F31BFE4CAC7D7C063E958A15C0CF553005B00",
           "size": 58411394
+        }
+      }
+    },
+    {
+      "version": "0.2.0.1",
+      "lineage": "remake",
+      "status": "archived",
+      "date": "2026-12-28",
+      "platforms": [
+        "android",
+        "windows",
+        "web",
+        "source"
+      ],
+      "release_url": "https://github.com/henerd/ArmorTurretTD-Archive/releases/tag/0.2.0.1",
+      "source_ref": "henerd/ArmorTurretTD@v0.2.0.1",
+      "notes": "3D 전장 7개와 65웨이브, 4m 사각형·육각형 격자, 포탑 6종, Windows·Android 네이티브 런처와 게임 팩 자동 업데이트",
+      "assets": {
+        "source": {
+          "file": "ArmorTurretTD_0.2.0.1_source.zip",
+          "sha256": "9AB53AAEDDD14BDE4568F6E19CAF60FF79DAF7E123459290E48F7409E889D4F4",
+          "size": 10737604
+        },
+        "windows": {
+          "file": "ArmorTurretTD_0.2.0.1_Windows.zip",
+          "sha256": "29AD071F8D1D3257DD2A98A9E9AA63E0664CA0D4413C22E5B6CE8E80DEAFE99F",
+          "size": 51786233
+        },
+        "web": {
+          "file": "ArmorTurretTD_0.2.0.1_Web.zip",
+          "sha256": "F1ECF84FE9B22CC6F1270C5741DF09DE347FCCFF9C614E665645BA3A94438DFB",
+          "size": 19636213
+        },
+        "android": {
+          "file": "ArmorTurretTD_0.2.0.1_Android.apk",
+          "sha256": "24AAF37CCFB2CA72B47D604863A22E96B6D1F9980157E60E0029FA5226564C07",
+          "size": 66390694
+        },
+        "windows_pack": {
+          "file": "ArmorTurretTD-Windows.pck",
+          "sha256": "C452A9A9522F84CDE06808C7A9645230A4230897E3F3945B31A273FDF5C0DBF3",
+          "size": 13914184
+        },
+        "android_pack": {
+          "file": "ArmorTurretTD-Android.pck",
+          "sha256": "C452A9A9522F84CDE06808C7A9645230A4230897E3F3945B31A273FDF5C0DBF3",
+          "size": 13914184
+        },
+        "checksums": {
+          "file": "SHA256SUMS.txt",
+          "sha256": "D3DF2C59757CFA168BD0E826E7DE4BCC8CA34C4364EE90E5FFD247D0091B07AE",
+          "size": 579
         }
       }
     }
