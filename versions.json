@@ -182,6 +182,58 @@
           "size": 579
         }
       }
+    },
+    {
+      "version": "0.2.1.0",
+      "lineage": "remake",
+      "status": "archived",
+      "date": "2026-12-28",
+      "platforms": [
+        "android",
+        "windows",
+        "web",
+        "source"
+      ],
+      "release_url": "https://github.com/henerd/ArmorTurretTD-Archive/releases/tag/0.2.1.0",
+      "source_ref": "henerd/ArmorTurretTD@v0.2.1.0",
+      "notes": "적 지상 차량 5종의 모델 개선, 포탑·판정별 전투음 14종, 첫 탄약 보급 안내 개선",
+      "assets": {
+        "source": {
+          "file": "ArmorTurretTD_0.2.1.0_source.zip",
+          "sha256": "2930B6A39A334E9749557354509CA2633465F99FA5F906CB12110B5A7CBE1CDB",
+          "size": 10795898
+        },
+        "windows": {
+          "file": "ArmorTurretTD_0.2.1.0_Windows.zip",
+          "sha256": "0762DB5EF9C288DDBE323633C54D0491800A87A04C5EEF423D5399B01CD3E7DB",
+          "size": 49510347
+        },
+        "web": {
+          "file": "ArmorTurretTD_0.2.1.0_Web.zip",
+          "sha256": "95C820A994E5BA3ECA61F87BF8339AA41E3F5FF419C48F8504175DE47BCE643F",
+          "size": 17359648
+        },
+        "android": {
+          "file": "ArmorTurretTD_0.2.1.0_Android.apk",
+          "sha256": "E2569073D485109C65F8F0CFC1DF4E3F73282D5B343794DD76ADF2A90020903F",
+          "size": 64126910
+        },
+        "windows_pack": {
+          "file": "ArmorTurretTD-Windows.pck",
+          "sha256": "1B020B4B1F63D100C024119B7F6F1BA5B5BD38F05109D82ACC7CB30DF3E4B6D3",
+          "size": 11650672
+        },
+        "android_pack": {
+          "file": "ArmorTurretTD-Android.pck",
+          "sha256": "1B020B4B1F63D100C024119B7F6F1BA5B5BD38F05109D82ACC7CB30DF3E4B6D3",
+          "size": 11650672
+        },
+        "checksums": {
+          "file": "SHA256SUMS.txt",
+          "sha256": "B8FFADA2EEEE96D679FDC60FCA96E81E11917A8FFF1C839671914E9A36931FC5",
+          "size": 579
+        }
+      }
     }
   ]
 }
