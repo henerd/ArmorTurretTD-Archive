@@ -286,6 +286,58 @@
           "size": 579
         }
       }
+    },
+    {
+      "version": "0.3.0.0",
+      "lineage": "remake",
+      "status": "archived",
+      "date": "2026-12-28",
+      "platforms": [
+        "android",
+        "windows",
+        "web",
+        "source"
+      ],
+      "release_url": "https://github.com/henerd/ArmorTurretTD-Archive/releases/tag/0.3.0.0",
+      "source_ref": "henerd/ArmorTurretTD@v0.3.0.0",
+      "notes": "IBIS 박격포와 포탑 목록 이동, 터치 조작 개선",
+      "assets": {
+        "source": {
+          "file": "ArmorTurretTD_0.3.0.0_source.zip",
+          "sha256": "88D10BC610972CD340F246AAD9F64546C75EB396D445A3FA379741CE6B827366",
+          "size": 11160357
+        },
+        "windows": {
+          "file": "ArmorTurretTD_0.3.0.0_Windows.zip",
+          "sha256": "E0119B15E15A0D0741BCDEBE32F386B242D5B5525CF0DCCEB0E60CA351893612",
+          "size": 50124782
+        },
+        "web": {
+          "file": "ArmorTurretTD_0.3.0.0_Web.zip",
+          "sha256": "A73F10C5099965D350EB3AB87299815278E5BD02ECE4ECCFC3DF0418648CAC4F",
+          "size": 17974493
+        },
+        "android": {
+          "file": "ArmorTurretTD_0.3.0.0_Android.apk",
+          "sha256": "7E20762F1AB53D6B88844CB114937A2E6B2DB4C70462570E6819B8CEE19B0121",
+          "size": 64779499
+        },
+        "windows_pack": {
+          "file": "ArmorTurretTD-Windows.pck",
+          "sha256": "2F805B5F96D76B2DBA8F174E438E7507BEABC819A7B52410266E4D8A90898ABD",
+          "size": 12296692
+        },
+        "android_pack": {
+          "file": "ArmorTurretTD-Android.pck",
+          "sha256": "2F805B5F96D76B2DBA8F174E438E7507BEABC819A7B52410266E4D8A90898ABD",
+          "size": 12296692
+        },
+        "checksums": {
+          "file": "SHA256SUMS.txt",
+          "sha256": "879D3B7385E88920A7140ABF5512D847A3838D0D7183A58617877C4E0CAF9AF0",
+          "size": 579
+        }
+      }
     }
   ]
 }
