@@ -20,6 +20,7 @@ Armor Turret TD의 모든 버전을 영구 보관하고, 언제든 다시 꺼내
 | 0.2.1.1 | 리메이크 | 2026-12-28 | Android · Windows · Web · Source | 전장 선택·종료 확인 | [Archive](versions/0.2.1.1/README.md) · [Releases](https://github.com/henerd/ArmorTurretTD-Archive/releases/tag/0.2.1.1) |
 | 0.3.0.0 | 리메이크 | 2026-12-28 | Android · Windows · Web · Source | IBIS 박격포·포탑 목록 | [Archive](versions/0.3.0.0/README.md) · [Releases](https://github.com/henerd/ArmorTurretTD-Archive/releases/tag/0.3.0.0) |
 | 0.3.1.0 | 리메이크 | 2026-12-29 | Android · Windows · Web · Source | 작전 저장과 불러오기·탄종 및 모듈 | [Archive](versions/0.3.1.0/README.md) · [Releases](https://github.com/henerd/ArmorTurretTD-Archive/releases/tag/0.3.1.0) |
+| 0.4.0.0 | 리메이크 | 2026-12-30 | Android · Windows · Web · Source | 청솔 고개·멀티슬롯·포탑링 | [Archive](versions/0.4.0.0/README.md) · [Releases](https://github.com/henerd/ArmorTurretTD-Archive/releases/tag/0.4.0.0) |
 
 새 계보(`0.0.1.0`~)의 버전은 이 저장소의 Releases와 `versions/` 폴더에 버전별로 영구 보관됩니다.
 
