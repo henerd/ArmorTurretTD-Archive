@@ -442,6 +442,58 @@
           "size": 579
         }
       }
+    },
+    {
+      "version": "0.4.1.0",
+      "lineage": "remake",
+      "status": "archived",
+      "date": "2026-12-30",
+      "platforms": [
+        "android",
+        "windows",
+        "web",
+        "source"
+      ],
+      "release_url": "https://github.com/henerd/ArmorTurretTD-Archive/releases/tag/0.4.1.0",
+      "source_ref": "henerd/ArmorTurretTD@v0.4.1.0",
+      "notes": "청솔 시추와 보관, 모듈 3칸, 카메라와 전투음",
+      "assets": {
+        "source": {
+          "file": "ArmorTurretTD_0.4.1.0_source.zip",
+          "sha256": "E178DEA8E5E39209A8BF330924A9D5B0945BA39E3CD16BE5CE6FA1EC3E8A84C9",
+          "size": 21994419
+        },
+        "windows": {
+          "file": "ArmorTurretTD_0.4.1.0_Windows.zip",
+          "sha256": "33B91DBD9C6B7690140AC1DDE80D7F2896A998B4CD06E12B8B32A8E3F976046E",
+          "size": 51878055
+        },
+        "web": {
+          "file": "ArmorTurretTD_0.4.1.0_Web.zip",
+          "sha256": "3F896CD66894612D0885AB229EEBB8425C98A45F3682931966F299E4471DB857",
+          "size": 19727347
+        },
+        "android": {
+          "file": "ArmorTurretTD_0.4.1.0_Android.apk",
+          "sha256": "9FA4F55D067BA6357337FAEB2266713729B60DE532BC228F0B3CF059B51542A5",
+          "size": 66564018
+        },
+        "windows_pack": {
+          "file": "ArmorTurretTD-Windows.pck",
+          "sha256": "384E8951FB54615A1B4BE3BA08D7ACA51DF18FC652832ED4BB9EE730F696C01B",
+          "size": 14070136
+        },
+        "android_pack": {
+          "file": "ArmorTurretTD-Android.pck",
+          "sha256": "384E8951FB54615A1B4BE3BA08D7ACA51DF18FC652832ED4BB9EE730F696C01B",
+          "size": 14070136
+        },
+        "checksums": {
+          "file": "SHA256SUMS.txt",
+          "sha256": "99E1DB2765525A891A17332D1C76F6337FC01C5A9F44DC0442161BDA99CCEBB8",
+          "size": 579
+        }
+      }
     }
   ]
 }
