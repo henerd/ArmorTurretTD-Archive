@@ -702,6 +702,58 @@
           "size": 579
         }
       }
+    },
+    {
+      "version": "0.5.1.2",
+      "lineage": "remake",
+      "status": "archived",
+      "date": "2026-12-31",
+      "platforms": [
+        "android",
+        "windows",
+        "web",
+        "source"
+      ],
+      "release_url": "https://github.com/henerd/ArmorTurretTD-Archive/releases/tag/0.5.1.2",
+      "source_ref": "henerd/ArmorTurretTD@v0.5.1.2",
+      "notes": "웨이브 중 포탑 건설 표시",
+      "assets": {
+        "source": {
+          "file": "ArmorTurretTD_0.5.1.2_source.zip",
+          "sha256": "DEBD3D3FB30DA588BA16B7359CD6C698365E493041F826A675F859679D45D73B",
+          "size": 23912888
+        },
+        "windows": {
+          "file": "ArmorTurretTD_0.5.1.2_Windows.zip",
+          "sha256": "5BDCCAE3E5206C6B397F6D6AD8C835811E54F29F1226F9017B93495560EFFF71",
+          "size": 53436692
+        },
+        "web": {
+          "file": "ArmorTurretTD_0.5.1.2_Web.zip",
+          "sha256": "266E136E3C6049BB4F490C16A05AEFEF89E58856FC9D3C0A9D3E7D3284C3D499",
+          "size": 21285339
+        },
+        "android": {
+          "file": "ArmorTurretTD_0.5.1.2_Android.apk",
+          "sha256": "B20D456B1D50839707688AA6EFB0AE74F2ACB111CA54CC1139DD9D1CDC753555",
+          "size": 68231128
+        },
+        "windows_pack": {
+          "file": "ArmorTurretTD-Windows.pck",
+          "sha256": "26EDCABCCA1DF51BBE7349EEC37CC52B33258DE9A4D7587BE4915FA994E19E86",
+          "size": 15740128
+        },
+        "android_pack": {
+          "file": "ArmorTurretTD-Android.pck",
+          "sha256": "26EDCABCCA1DF51BBE7349EEC37CC52B33258DE9A4D7587BE4915FA994E19E86",
+          "size": 15740128
+        },
+        "checksums": {
+          "file": "SHA256SUMS.txt",
+          "sha256": "1AEFC0232F8BDC670BF2A1DE4BDDD24B4C36BD73A12EB5C101301A08B6A4B9BB",
+          "size": 579
+        }
+      }
     }
   ]
 }

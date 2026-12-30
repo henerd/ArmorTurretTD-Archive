@@ -26,6 +26,7 @@ Armor Turret TD의 모든 버전을 영구 보관하고, 언제든 다시 꺼내
 | 0.5.0.0 | 리메이크 | 2026-12-30 | Android · Windows · Web · Source | GEMINI 쌍열포·런처 안정화 | [Archive](versions/0.5.0.0/README.md) · [Releases](https://github.com/henerd/ArmorTurretTD-Archive/releases/tag/0.5.0.0) |
 | 0.5.1.0 | 리메이크 | 2026-12-31 | Android · Windows · Web · Source | 공용 모듈 7종 | [Archive](versions/0.5.1.0/README.md) · [Releases](https://github.com/henerd/ArmorTurretTD-Archive/releases/tag/0.5.1.0) |
 | 0.5.1.1 | 리메이크 | 2026-12-31 | Android · Windows · Web · Source | 3D 기지와 포탑 표시 개선 | [Archive](versions/0.5.1.1/README.md) · [Releases](https://github.com/henerd/ArmorTurretTD-Archive/releases/tag/0.5.1.1) |
+| 0.5.1.2 | 리메이크 | 2026-12-31 | Android · Windows · Web · Source | 웨이브 중 포탑 건설 표시 | [Archive](versions/0.5.1.2/README.md) · [Releases](https://github.com/henerd/ArmorTurretTD-Archive/releases/tag/0.5.1.2) |
 
 새 계보(`0.0.1.0`~)의 버전은 이 저장소의 Releases와 `versions/` 폴더에 버전별로 영구 보관됩니다.
 
