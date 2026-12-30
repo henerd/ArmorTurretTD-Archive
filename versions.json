@@ -494,6 +494,58 @@
           "size": 579
         }
       }
+    },
+    {
+      "version": "0.4.1.1",
+      "lineage": "remake",
+      "status": "archived",
+      "date": "2026-12-30",
+      "platforms": [
+        "android",
+        "windows",
+        "web",
+        "source"
+      ],
+      "release_url": "https://github.com/henerd/ArmorTurretTD-Archive/releases/tag/0.4.1.1",
+      "source_ref": "henerd/ArmorTurretTD@v0.4.1.1",
+      "notes": "청솔 고개 카메라와 기지 확대, 전투 HUD와 자원 표시",
+      "assets": {
+        "source": {
+          "file": "ArmorTurretTD_0.4.1.1_source.zip",
+          "sha256": "2F2B3ECF46EBBCFFECE355699DFF254E0C48A35A20626EFBDE87C9A95FB5A9FD",
+          "size": 22003949
+        },
+        "windows": {
+          "file": "ArmorTurretTD_0.4.1.1_Windows.zip",
+          "sha256": "2AE1396C07FC2FCE71037D4087B80A99E72CDE3DBBEBF062DA84BDA988853A28",
+          "size": 52360435
+        },
+        "web": {
+          "file": "ArmorTurretTD_0.4.1.1_Web.zip",
+          "sha256": "895FAFA6A6735B2328DADFA635493D8F84C54C44254ECBC1005881F7A86AFEEB",
+          "size": 20209480
+        },
+        "android": {
+          "file": "ArmorTurretTD_0.4.1.1_Android.apk",
+          "sha256": "9C2A1D5F5F5683B4A45F380E33EEE1AE242ECF3872FC5E492C0CAACA4A8AFBEF",
+          "size": 67052901
+        },
+        "windows_pack": {
+          "file": "ArmorTurretTD-Windows.pck",
+          "sha256": "D7AB6239F160F773BB4311C051470A5F1B2073519C82D83354818F285A11E9AE",
+          "size": 14555840
+        },
+        "android_pack": {
+          "file": "ArmorTurretTD-Android.pck",
+          "sha256": "D7AB6239F160F773BB4311C051470A5F1B2073519C82D83354818F285A11E9AE",
+          "size": 14555840
+        },
+        "checksums": {
+          "file": "SHA256SUMS.txt",
+          "sha256": "159B2BA8552E21E78F8A8E85F02BF73714B16CED981D4A3E13F341C047CF87BB",
+          "size": 579
+        }
+      }
     }
   ]
 }
