@@ -650,6 +650,58 @@
           "size": 579
         }
       }
+    },
+    {
+      "version": "0.5.1.1",
+      "lineage": "remake",
+      "status": "archived",
+      "date": "2026-12-31",
+      "platforms": [
+        "android",
+        "windows",
+        "web",
+        "source"
+      ],
+      "release_url": "https://github.com/henerd/ArmorTurretTD-Archive/releases/tag/0.5.1.1",
+      "source_ref": "henerd/ArmorTurretTD@v0.5.1.1",
+      "notes": "청솔 고개 3D 기지와 포탑 표시·음량 조정",
+      "assets": {
+        "source": {
+          "file": "ArmorTurretTD_0.5.1.1_source.zip",
+          "sha256": "AD5757607306CC9AE7E55B6960EFA9C40328FDDEA72CAD357F879CB28EB30AE9",
+          "size": 23888631
+        },
+        "windows": {
+          "file": "ArmorTurretTD_0.5.1.1_Windows.zip",
+          "sha256": "AE9495C5D66FFE878BDB680B078F5B616A0B25C43D24288460F5798155D9F59A",
+          "size": 53427313
+        },
+        "web": {
+          "file": "ArmorTurretTD_0.5.1.1_Web.zip",
+          "sha256": "AC93B862C18F0133A5074D2F558CAC03F4D74B1B4EBD433AD400681C6A1C4E64",
+          "size": 21275886
+        },
+        "android": {
+          "file": "ArmorTurretTD_0.5.1.1_Android.apk",
+          "sha256": "277D801C6687F68185832C0BC95936BEF7114958B8551C027A38527DAAF67A30",
+          "size": 68222538
+        },
+        "windows_pack": {
+          "file": "ArmorTurretTD-Windows.pck",
+          "sha256": "7DB55A43A59A6952C26AE6A9F608AF5FA7894642D73E197A36A4ECC4CA227212",
+          "size": 15730480
+        },
+        "android_pack": {
+          "file": "ArmorTurretTD-Android.pck",
+          "sha256": "7DB55A43A59A6952C26AE6A9F608AF5FA7894642D73E197A36A4ECC4CA227212",
+          "size": 15730480
+        },
+        "checksums": {
+          "file": "SHA256SUMS.txt",
+          "sha256": "1C43A497CD3BC949CF1C81AC2D9B95E37EC046DDC543480DFE11B43AAEB1020F",
+          "size": 579
+        }
+      }
     }
   ]
 }
