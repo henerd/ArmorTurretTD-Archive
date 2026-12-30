@@ -546,6 +546,58 @@
           "size": 579
         }
       }
+    },
+    {
+      "version": "0.5.0.0",
+      "lineage": "remake",
+      "status": "archived",
+      "date": "2026-12-30",
+      "platforms": [
+        "android",
+        "windows",
+        "web",
+        "source"
+      ],
+      "release_url": "https://github.com/henerd/ArmorTurretTD-Archive/releases/tag/0.5.0.0",
+      "source_ref": "henerd/ArmorTurretTD@v0.5.0.0",
+      "notes": "GEMINI 122mm 쌍열포, 강화 냉각기와 런처 안정화",
+      "assets": {
+        "source": {
+          "file": "ArmorTurretTD_0.5.0.0_source.zip",
+          "sha256": "FCF83EAB5CAC9478ADE84DF57EEE0AD0F9AFAA44441DF560D7AE17DDECC4FEB9",
+          "size": 22953636
+        },
+        "windows": {
+          "file": "ArmorTurretTD_0.5.0.0_Windows.zip",
+          "sha256": "5ABEE55B88009284067F5B8502ED8AB62CD04C43E8B3D73B7DFA104BCB5821C9",
+          "size": 53450326
+        },
+        "web": {
+          "file": "ArmorTurretTD_0.5.0.0_Web.zip",
+          "sha256": "C4F957A3A1D984E63E79768DDBFC5E4D206F5FC8B58F11577154A0FD0DC05A26",
+          "size": 21299457
+        },
+        "android": {
+          "file": "ArmorTurretTD_0.5.0.0_Android.apk",
+          "sha256": "2AC8F161846D3F1353374F61F5435707858E433863EA3F8DC7442C7C1EDEEC70",
+          "size": 68197115
+        },
+        "windows_pack": {
+          "file": "ArmorTurretTD-Windows.pck",
+          "sha256": "00E70EF11125D9CD4866A4945979DED3C0BB5CE1379CAC81DCF084635723CEC5",
+          "size": 15697424
+        },
+        "android_pack": {
+          "file": "ArmorTurretTD-Android.pck",
+          "sha256": "00E70EF11125D9CD4866A4945979DED3C0BB5CE1379CAC81DCF084635723CEC5",
+          "size": 15697424
+        },
+        "checksums": {
+          "file": "SHA256SUMS.txt",
+          "sha256": "AAE4878CE5DCFD9CA9157FE6A900528109A89135FACEA9968AC1FBC3194B91C1",
+          "size": 579
+        }
+      }
     }
   ]
 }
