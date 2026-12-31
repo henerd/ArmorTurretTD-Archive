@@ -806,6 +806,58 @@
           "size": 579
         }
       }
+    },
+    {
+      "version": "0.5.1.4",
+      "lineage": "remake",
+      "status": "archived",
+      "date": "2026-12-31",
+      "platforms": [
+        "android",
+        "windows",
+        "web",
+        "source"
+      ],
+      "release_url": "https://github.com/henerd/ArmorTurretTD-Archive/releases/tag/0.5.1.4",
+      "source_ref": "henerd/ArmorTurretTD@v0.5.1.4",
+      "notes": "폭발음 조정과 포탑 식별 개선",
+      "assets": {
+        "source": {
+          "file": "ArmorTurretTD_0.5.1.4_source.zip",
+          "sha256": "1F3A15E70EFB68E39CDE17C0B927DCD953281CF6BD142543FB7F553B2C083A9D",
+          "size": 23915308
+        },
+        "windows": {
+          "file": "ArmorTurretTD_0.5.1.4_Windows.zip",
+          "sha256": "FD430468B08CA1392ADA4DD5BC2137371E915814CABAA778F1AC58368CB068A2",
+          "size": 53438202
+        },
+        "web": {
+          "file": "ArmorTurretTD_0.5.1.4_Web.zip",
+          "sha256": "C47319EA60187D9390B6DEBD8771EB45453185AC825F8CB80FF378D73EAE106D",
+          "size": 21287564
+        },
+        "android": {
+          "file": "ArmorTurretTD_0.5.1.4_Android.apk",
+          "sha256": "58222DDEFE32C9B6338F7C5AA0C64B1B9FC1796BDEC820A1F5C692F423E2736E",
+          "size": 68235224
+        },
+        "windows_pack": {
+          "file": "ArmorTurretTD-Windows.pck",
+          "sha256": "B2BD63A64EB7A22CDA97939247DE992F2193AFB5CAA5F991A2949BB7AD2A9AEE",
+          "size": 15742128
+        },
+        "android_pack": {
+          "file": "ArmorTurretTD-Android.pck",
+          "sha256": "B2BD63A64EB7A22CDA97939247DE992F2193AFB5CAA5F991A2949BB7AD2A9AEE",
+          "size": 15742128
+        },
+        "checksums": {
+          "file": "SHA256SUMS.txt",
+          "sha256": "11BE873B16F81C5064477C0E6B3D8C1E5E29E3A7542F593AB7A7D578178D7634",
+          "size": 579
+        }
+      }
     }
   ]
 }
