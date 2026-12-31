@@ -754,6 +754,58 @@
           "size": 579
         }
       }
+    },
+    {
+      "version": "0.5.1.3",
+      "lineage": "remake",
+      "status": "archived",
+      "date": "2026-12-31",
+      "platforms": [
+        "android",
+        "windows",
+        "web",
+        "source"
+      ],
+      "release_url": "https://github.com/henerd/ArmorTurretTD-Archive/releases/tag/0.5.1.3",
+      "source_ref": "henerd/ArmorTurretTD@v0.5.1.3",
+      "notes": "터치 시점 조작과 폴더블 화면 개선",
+      "assets": {
+        "source": {
+          "file": "ArmorTurretTD_0.5.1.3_source.zip",
+          "sha256": "6D7BC7025E0CF0BF065B2DA9A1EBF0D376651EB676BE95ECC7BD9B2012BB9EFE",
+          "size": 23915256
+        },
+        "windows": {
+          "file": "ArmorTurretTD_0.5.1.3_Windows.zip",
+          "sha256": "FD8C13CF447050FE1B13AA37693F3DF24F2F9D19577CDF2A77093E93B2B45698",
+          "size": 53438475
+        },
+        "web": {
+          "file": "ArmorTurretTD_0.5.1.3_Web.zip",
+          "sha256": "5EBED5EB20771ABB724437085428C207DDF042B98BA359A0EA7554CC858F50E1",
+          "size": 21287875
+        },
+        "android": {
+          "file": "ArmorTurretTD_0.5.1.3_Android.apk",
+          "sha256": "394FA360F613C1B6A132907087D6B137B37BEEF0A937C53F56A6C4B002C50D21",
+          "size": 68235224
+        },
+        "windows_pack": {
+          "file": "ArmorTurretTD-Windows.pck",
+          "sha256": "E21E61FE9F8659952DEC961EBEF6E474E4C0E39DBADA1A758A3F5D5AEEFD8D0F",
+          "size": 15742544
+        },
+        "android_pack": {
+          "file": "ArmorTurretTD-Android.pck",
+          "sha256": "E21E61FE9F8659952DEC961EBEF6E474E4C0E39DBADA1A758A3F5D5AEEFD8D0F",
+          "size": 15742544
+        },
+        "checksums": {
+          "file": "SHA256SUMS.txt",
+          "sha256": "6093F935D45ACF39A525BC0C6D431C002AE5DED9EDFD86A9F3C54FD6FEE436F6",
+          "size": 579
+        }
+      }
     }
   ]
 }
