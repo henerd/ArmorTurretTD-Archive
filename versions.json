@@ -858,6 +858,58 @@
           "size": 579
         }
       }
+    },
+    {
+      "version": "0.5.1.5",
+      "lineage": "remake",
+      "status": "archived",
+      "date": "2026-12-31",
+      "platforms": [
+        "android",
+        "windows",
+        "web",
+        "source"
+      ],
+      "release_url": "https://github.com/henerd/ArmorTurretTD-Archive/releases/tag/0.5.1.5",
+      "source_ref": "henerd/ArmorTurretTD@v0.5.1.5",
+      "notes": "포성과 관통음 조정 및 보급기지 지면 수정",
+      "assets": {
+        "source": {
+          "file": "ArmorTurretTD_0.5.1.5_source.zip",
+          "sha256": "53C5473E75065205225D2D8835F64FA3C6A46782A952B894767920EE555171EF",
+          "size": 23915539
+        },
+        "windows": {
+          "file": "ArmorTurretTD_0.5.1.5_Windows.zip",
+          "sha256": "F49CAE45D45DAC8A7A37BBD4850D04C641216AFD28DA4211B31B6177EA565E41",
+          "size": 53438460
+        },
+        "web": {
+          "file": "ArmorTurretTD_0.5.1.5_Web.zip",
+          "sha256": "422ED9251316A282CF61288B863C3668C42F7D00694D882BD3E31C17DE04B6AD",
+          "size": 21287818
+        },
+        "android": {
+          "file": "ArmorTurretTD_0.5.1.5_Android.apk",
+          "sha256": "B8E836C7EE56B6FCB52CA3A836DBDD91654B361A0E08266766260D2E1C8A8700",
+          "size": 68235224
+        },
+        "windows_pack": {
+          "file": "ArmorTurretTD-Windows.pck",
+          "sha256": "536C4A474D4C49B162744461017AE1E70317048F2E0C83432ED9183A977C930D",
+          "size": 15742464
+        },
+        "android_pack": {
+          "file": "ArmorTurretTD-Android.pck",
+          "sha256": "536C4A474D4C49B162744461017AE1E70317048F2E0C83432ED9183A977C930D",
+          "size": 15742464
+        },
+        "checksums": {
+          "file": "SHA256SUMS.txt",
+          "sha256": "9F9D7ABD89EA5B83F9BFDD1233D3C282112BC7A9098E0CAF65B6B14CA9433FA1",
+          "size": 579
+        }
+      }
     }
   ]
 }
