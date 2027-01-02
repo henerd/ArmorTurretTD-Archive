@@ -1066,6 +1066,58 @@
           "size": 579
         }
       }
+    },
+    {
+      "version": "0.7.1.0",
+      "lineage": "remake",
+      "status": "archived",
+      "date": "2027-01-02",
+      "platforms": [
+        "android",
+        "windows",
+        "web",
+        "source"
+      ],
+      "release_url": "https://github.com/henerd/ArmorTurretTD-Archive/releases/tag/0.7.1.0",
+      "source_ref": "henerd/ArmorTurretTD@v0.7.1.0",
+      "notes": "추가 전장 건설 제한과 기지·시추기 수동 배치",
+      "assets": {
+        "source": {
+          "file": "ArmorTurretTD_0.7.1.0_source.zip",
+          "sha256": "640F93B5F1899B7F10C1EE8120A22C6F6D283F10EDA205771556A98E9C56D6E1",
+          "size": 31324645
+        },
+        "windows": {
+          "file": "ArmorTurretTD_0.7.1.0_Windows.zip",
+          "sha256": "83F288ECDAD47525832D81B88F1B07F35F600EBBDD8467900E45AEB50E2081DC",
+          "size": 57213280
+        },
+        "web": {
+          "file": "ArmorTurretTD_0.7.1.0_Web.zip",
+          "sha256": "49B7C9620C1233BE632988F941AC1B91E1B1682425DF1A58E40E32B37CDD4C11",
+          "size": 25063852
+        },
+        "android": {
+          "file": "ArmorTurretTD_0.7.1.0_Android.apk",
+          "sha256": "EEE9FED269CDCFB4F3AA1A22571B891871673DC783767CCE19639EDD47E4370E",
+          "size": 72315621
+        },
+        "windows_pack": {
+          "file": "ArmorTurretTD-Windows.pck",
+          "sha256": "D47E05B5181DC95ADB27C4E70E9242071A9139A0219DE341E4465848666196E3",
+          "size": 19894636
+        },
+        "android_pack": {
+          "file": "ArmorTurretTD-Android.pck",
+          "sha256": "D47E05B5181DC95ADB27C4E70E9242071A9139A0219DE341E4465848666196E3",
+          "size": 19894636
+        },
+        "checksums": {
+          "file": "SHA256SUMS.txt",
+          "sha256": "723A7A43FA6181013A222E4364FA356B4503976C9F4741C01E96DC5ABCEB8BC2",
+          "size": 579
+        }
+      }
     }
   ]
 }
