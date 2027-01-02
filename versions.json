@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "versions": [
     {
       "version": "legacy-v0.2.0-alpha",
@@ -1011,6 +1011,58 @@
         "checksums": {
           "file": "SHA256SUMS.txt",
           "sha256": "BCD1967BA5D8F5D7D15339518B00E47653725BB9338903004A16A324094F6BC9",
+          "size": 579
+        }
+      }
+    },
+    {
+      "version": "0.7.0.0",
+      "lineage": "remake",
+      "status": "archived",
+      "date": "2027-01-02",
+      "platforms": [
+        "android",
+        "windows",
+        "web",
+        "source"
+      ],
+      "release_url": "https://github.com/henerd/ArmorTurretTD-Archive/releases/tag/0.7.0.0",
+      "source_ref": "henerd/ArmorTurretTD@v0.7.0.0",
+      "notes": "아흐트 88mm 매복포와 탄도·피격 연출 개선",
+      "assets": {
+        "source": {
+          "file": "ArmorTurretTD_0.7.0.0_source.zip",
+          "sha256": "93359247734800BEF50EAD591B01FBDEFD93D9155DDF2B96C86FCA5583F6ED8C",
+          "size": 31321983
+        },
+        "windows": {
+          "file": "ArmorTurretTD_0.7.0.0_Windows.zip",
+          "sha256": "C740DC16483E43DAC76FF7C7AF7457338ACAF71E4B9CAA059F2C468A17B66CFC",
+          "size": 57208851
+        },
+        "web": {
+          "file": "ArmorTurretTD_0.7.0.0_Web.zip",
+          "sha256": "7A2FA8083673F17D7FEFC7A2B7AD940131E44BD95EE80C7463B745D6F079381E",
+          "size": 25058379
+        },
+        "android": {
+          "file": "ArmorTurretTD_0.7.0.0_Android.apk",
+          "sha256": "CFDDA87F571B4AE1AB63F06428D4B754AA581AA6E7BBD6561E36072D31CF42D0",
+          "size": 72307262
+        },
+        "windows_pack": {
+          "file": "ArmorTurretTD-Windows.pck",
+          "sha256": "2D3AE256881CE7807EDF9246649CF904BE6129FE3B1BB1F18D5E93690F2D1E8D",
+          "size": 19889692
+        },
+        "android_pack": {
+          "file": "ArmorTurretTD-Android.pck",
+          "sha256": "2D3AE256881CE7807EDF9246649CF904BE6129FE3B1BB1F18D5E93690F2D1E8D",
+          "size": 19889692
+        },
+        "checksums": {
+          "file": "SHA256SUMS.txt",
+          "sha256": "97EE524EC8B421612F99A35876FD9873E6371E184BF10940145D923E749AA0FE",
           "size": 579
         }
       }

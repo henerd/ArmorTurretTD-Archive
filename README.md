@@ -32,6 +32,7 @@ Armor Turret TD의 모든 버전을 영구 보관하고, 언제든 다시 꺼내
 | 0.5.1.5 | 리메이크 | 2026-12-31 | Android · Windows · Web · Source | 포성과 관통음 조정 및 보급기지 지면 수정 | [Archive](versions/0.5.1.5/README.md) · [Releases](https://github.com/henerd/ArmorTurretTD-Archive/releases/tag/0.5.1.5) |
 | 0.6.0.0 | 리메이크 | 2027-01-01 | Android · Windows · Web · Source | 신규 적 전차와 추가 전장, 전장 환경음 | [Archive](versions/0.6.0.0/README.md) · [Releases](https://github.com/henerd/ArmorTurretTD-Archive/releases/tag/0.6.0.0) |
 | 0.6.0.1 | 리메이크 | 2027-01-01 | Android · Windows · Web · Source | 추가 전장 무한 모드와 기지 운영 | [Archive](versions/0.6.0.1/README.md) · [Releases](https://github.com/henerd/ArmorTurretTD-Archive/releases/tag/0.6.0.1) |
+| 0.7.0.0 | 리메이크 | 2027-01-02 | Android · Windows · Web · Source | 아흐트 88mm 매복포와 탄도·피격 연출 개선 | [Archive](versions/0.7.0.0/README.md) · [Releases](https://github.com/henerd/ArmorTurretTD-Archive/releases/tag/0.7.0.0) |
 
 새 계보(`0.0.1.0`~)의 버전은 이 저장소의 Releases와 `versions/` 폴더에 버전별로 영구 보관됩니다.
 
